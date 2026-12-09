@@ -4,7 +4,7 @@
 
 - Interests: linux, vim, ai, ui/ux, programming languages, distributed systems
 
-- Hobbies: rock climbing, lifting, road biking, reading, computers, physics, philosophy
+- Hobbies: rock climbing, powerlifting, reading, physics, philosophy
 
 - Dev env: arch, hyprland, neovim, pi
 
