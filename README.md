@@ -6,6 +6,6 @@
 
 - Hobbies: rock climbing, lifting, road biking, reading, computers, physics, philosophy
 
-- Dev env: arch, hyprland, neovim, pi, cursor, vscode
+- Dev env: arch, hyprland, neovim, pi
 
 #### [To find out more about me go to my website.](https://zacbemis.com)
